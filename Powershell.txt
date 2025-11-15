@@ -1,0 +1,30 @@
+cmdlets - built-in functions in powershell like Get-Process, Get-Service
+pipeline (|) is used to pass output of 1 to another
+ex. Get-Service | Where-Object ($_status -eq "Running")
+
+Variables & Datatypes
+
+$name = "Suyog"
+Types : [string], [int], [bool], [array], [hashtable]
+
+ex. 
+$arr = @(1, 2, 3)
+$hash =  @{Name="Suyog"; Age=26; Role="DevOps"}
+
+Loops & Conditions
+if ($age -gt 18) {
+    Write-Output "Adult"
+} elseif ($age -eq 18) {
+    Write-Output "Just became Adult"
+} else {
+    Write-Output "Minor"
+}
+
+functions ;
+
+function Get-Sum {
+    param ($a, $b)
+    return $a + $b
+}
+
+
